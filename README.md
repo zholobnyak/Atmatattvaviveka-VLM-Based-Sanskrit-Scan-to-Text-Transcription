@@ -49,7 +49,7 @@ Calcutta-700047
 ---
 
 **VLM-Based text transcription (NOT OCR!)** from the original scan of the book.  
-printed pp. 1–765 (PDF pp. 18–782) 783/966 pages transcribed (80.7%);  
+674/948 printed pages transcribed (71.1%); UNFINISHED.
 Done by Muse Ember 1.1.
 
 ### Transcription Process
